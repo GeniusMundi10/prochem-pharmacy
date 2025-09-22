@@ -100,9 +100,9 @@ export default function ContactPage() {
               </CardHeader>
               <CardContent>
                 <div className="space-y-2">
-                  <p className="text-lg font-semibold text-foreground">+1 (555) 123-4567</p>
+                  <p className="text-lg font-semibold text-foreground">9350103672</p>
                   <p className="text-muted-foreground">Sales & General Inquiries</p>
-                  <p className="text-lg font-semibold text-foreground">+1 (555) 123-4568</p>
+                  <p className="text-lg font-semibold text-foreground">9350103672</p>
                   <p className="text-muted-foreground">Technical Support</p>
                   <div className="flex items-center justify-center space-x-2 text-sm text-muted-foreground mt-4">
                     <Clock className="h-4 w-4" />
@@ -119,11 +119,11 @@ export default function ContactPage() {
               </CardHeader>
               <CardContent>
                 <div className="space-y-2">
-                  <p className="text-lg font-semibold text-foreground">info@prochem.com</p>
+                  <p className="text-lg font-semibold text-foreground">prochembios@gmail.com</p>
                   <p className="text-muted-foreground">General Information</p>
-                  <p className="text-lg font-semibold text-foreground">sales@prochem.com</p>
+                  <p className="text-lg font-semibold text-foreground">prochembios@gmail.com</p>
                   <p className="text-muted-foreground">Sales & Partnerships</p>
-                  <p className="text-lg font-semibold text-foreground">support@prochem.com</p>
+                  <p className="text-lg font-semibold text-foreground">prochembios@gmail.com</p>
                   <p className="text-muted-foreground">Technical Support</p>
                 </div>
               </CardContent>
@@ -137,9 +137,9 @@ export default function ContactPage() {
               <CardContent>
                 <div className="space-y-2">
                   <p className="text-lg font-semibold text-foreground">PROCHEM Headquarters</p>
-                  <p className="text-muted-foreground">123 Pharma Street</p>
-                  <p className="text-muted-foreground">Medical District</p>
-                  <p className="text-muted-foreground">Healthcare City, HC 12345</p>
+                  <p className="text-muted-foreground">S-0002/37, Sector -3, Rohini Markland CSC-10</p>
+                  <p className="text-muted-foreground">North West Delhi, Delhi</p>
+                  <p className="text-muted-foreground">110085, India</p>
                   <div className="flex items-center justify-center space-x-2 text-sm text-muted-foreground mt-4">
                     <Building2 className="h-4 w-4" />
                     <span>Manufacturing & R&D Facility</span>
@@ -463,15 +463,15 @@ export default function ContactPage() {
               <div className="space-y-2">
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <Phone className="h-4 w-4" />
-                  <span>+1 (555) 123-4567</span>
+                  <span>9350103672</span>
                 </div>
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <Mail className="h-4 w-4" />
-                  <span>info@prochem.com</span>
+                  <span>prochembios@gmail.com</span>
                 </div>
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <MapPin className="h-4 w-4" />
-                  <span>123 Pharma Street, Medical District</span>
+                  <span>S-0002/37, Sector -3, Rohini Markland CSC-10, North West Delhi, Delhi 110085, India</span>
                 </div>
               </div>
             </div>

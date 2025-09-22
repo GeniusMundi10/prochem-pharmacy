@@ -474,15 +474,15 @@ export default function AboutPage() {
               <div className="space-y-2">
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <Phone className="h-4 w-4" />
-                  <span>+1 (555) 123-4567</span>
+                  <span>9350103672</span>
                 </div>
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <Mail className="h-4 w-4" />
-                  <span>info@prochem.com</span>
+                  <span>prochembios@gmail.com</span>
                 </div>
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <MapPin className="h-4 w-4" />
-                  <span>123 Pharma Street, Medical District</span>
+                  <span>S-0002/37, Sector -3, Rohini Markland CSC-10, North West Delhi, Delhi 110085, India</span>
                 </div>
               </div>
             </div>

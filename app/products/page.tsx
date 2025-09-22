@@ -234,6 +234,187 @@ const products = [
       "Clears allergic reaction",
     ],
   },
+  {
+    id: "nimsa-p",
+    name: "Nimsa-P",
+    category: "Analgesic & Antipyretic",
+    composition: "Nimesulide 100 mg + Paracetamol 325 mg",
+    form: "Tablets",
+    image: "/images/Nimsa%20%26%20P.jpg",
+    description: "Rapidly relieves pain, inflammation & fever",
+    indications: [
+      "Controlling Fever",
+      "Sports Injuries",
+      "Osteoarthritis",
+      "ENT Disorders",
+      "Dental Surgery",
+      "Post Operative Trauma",
+    ],
+    benefits: [
+      "Effective and well tolerated",
+      "Potent analgesic action",
+      "Helps reduce inflammation",
+    ],
+  },
+  {
+    id: "protrol-nano-shot",
+    name: "Protrol Nano Shot",
+    category: "Bone Health",
+    composition: "Cholecalciferol 60000 I.U.",
+    form: "Syrup",
+    image: "/images/Protrol%20Nano%20Shot.jpg",
+    description: "A restorative supplement for stronger bones & better health",
+    indications: [
+      "Osteopenia",
+      "Steroid-induced Osteoporosis",
+      "Prophylaxis of Osteoporotic Fracture",
+      "Post-menopausal Osteoporosis",
+      "Severe Hypocalcemia in Renal Impairment",
+      "Hormone Replacement Therapy",
+    ],
+    benefits: [
+      "Re-establishes vitamin D levels",
+      "Enhances calcium absorption & re-uptake",
+      "Maintains calcium balance",
+      "Reduces parathormone levels",
+      "Improves skeletal muscle strength",
+    ],
+  },
+  {
+    id: "phygest-500",
+    name: "Phygest-500",
+    category: "Gynecology",
+    composition: "Hydroxy Progesterone 500 mg",
+    form: "Injection",
+    image: "/images/Phygest-500.jpg",
+    description: "For a healthy pregnancy outcome",
+    indications: [
+      "Habitual & Threatened Abortion",
+      "Pre-term Delivery",
+      "Low Birth Weight Babies",
+      "Luteal Phase Defect",
+    ],
+    benefits: [
+      "Reduces frequency of uterine contractions",
+      "Improves endometrial thickness & implantation receptivity",
+      "Enhances growth of lactating glands during pregnancy",
+    ],
+  },
+  {
+    id: "pelvi-asf-kit",
+    name: "Pelvi Asf-Kit",
+    category: "Gynecology",
+    composition: "Azithromycin 1 g (1 tab) + Secnidazole 1 g (2 tabs) + Fluconazole 150 mg (1 tab)",
+    form: "Kit (Tablets)",
+    image: "/images/Pelvi%20ASF-Kit.jpg",
+    description: "A single step for multiple problems in a single patient",
+    indications: [
+      "Bacterial Vaginitis",
+      "Anaerobic Infections",
+      "Trichomoniasis Vaginitis",
+      "Chlamydial Vaginitis",
+      "Candida/Yeast Infection",
+      "Vulvitis",
+      "Chronic Vulvovaginal Candidiasis",
+    ],
+    benefits: [
+      "Offers convenience of therapy",
+      "Controls abnormal discharge & discomfort",
+      "Eradicates pain, inflammation, itching & irritation",
+    ],
+  },
+  {
+    id: "proplus",
+    name: "ProPlus",
+    category: "Nutrition",
+    composition: "Protein supplement with vitamins & minerals (with DHA)",
+    form: "Powder/Supplement",
+    image: "/images/ProPlus.jpg",
+    description: "A complete growth formula — the right protein supplement",
+    indications: [
+      "General Debility",
+      "Growing Age",
+      "Immune Defence",
+      "Convalescence",
+      "Pregnancy & Lactation",
+      "Lowering High Blood Pressure",
+    ],
+    benefits: [
+      "Offers protein & essential amino acids for growth & support",
+      "Provides quick source of energy & restores vitality",
+      "Fortified with essential minerals and antioxidants",
+    ],
+  },
+  {
+    id: "rubizox",
+    name: "Rubizox",
+    category: "Analgesic & Antipyretic",
+    composition: "Diclofenac 50 mg + Paracetamol 325 mg + Chlorzoxazone 250 mg",
+    form: "Tablets",
+    image: "/images/Rubizox.jpg",
+    description: "Powerful trio for anti-inflammatory, analgesic & skeletal muscle relaxation",
+    indications: [
+      "Spondylitis",
+      "Arthritis",
+      "Post Surgical Pain",
+      "Orthopaedic Pain",
+      "Sprains & Strains",
+      "Sports Injuries",
+      "Low Back Pain",
+      "Muscle Aches",
+      "Dental Pain",
+    ],
+    benefits: [
+      "Effective for acute and chronic painful inflammatory conditions",
+      "Relaxes tight muscles and relieves cramping & stiffness",
+      "Safe and well tolerable",
+    ],
+  },
+  {
+    id: "tacid-dsr",
+    name: "Tacid-DSR",
+    category: "Gastrointestinal",
+    composition: "Pantoprazole 40 mg + Domperidone 30 mg (SR)",
+    form: "Capsule",
+    image: "/images/Tacid-DSR.jpg",
+    description: "Complete assurance of strong relief in GERD and acid peptic disorders",
+    indications: [
+      "Acid Reflux",
+      "GERD",
+      "Drug Induced Gastritis",
+      "Heart Burn",
+      "NSAID Associated Ulcers",
+      "Reflux Oesophagitis",
+      "Dyspepsia",
+      "Nausea & Vomiting",
+      "Peptic Ulcer",
+    ],
+    benefits: [
+      "Rapid onset with 24-hour acid suppression",
+      "Improves GI emptying rate (SR)",
+      "Excellent patient compliance",
+    ],
+  },
+  {
+    id: "rhymens",
+    name: "Rhymens",
+    category: "Gynecology",
+    composition: "Ayurvedic uterine tonic with Ashoka, Lodhra, Ashwagandha and others",
+    form: "Syrup/Tonic",
+    image: "/images/Rhymens.jpg",
+    description: "A complete ayurvedic uterine tonic — restores natural rhythm of menstruation",
+    indications: [
+      "Irregular Menstruation",
+      "Hypermenorrhoea (long term)",
+      "Unexplained Infertility",
+      "Polycystic Ovarian Syndrome (PCOS)",
+    ],
+    benefits: [
+      "Free from adversities of synthetic hormones",
+      "Safe on long-term usage",
+      "Helps her feel better than well",
+    ],
+  },
 ]
 
 const categories = [
@@ -244,6 +425,9 @@ const categories = [
   "Pediatric Supplements",
   "Bone Health",
   "Respiratory",
+  "Analgesic & Antipyretic",
+  "Gynecology",
+  "Nutrition",
 ]
 
 export default function ProductsPage() {
@@ -384,15 +568,15 @@ export default function ProductsPage() {
               <div className="space-y-2">
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <Phone className="h-4 w-4" />
-                  <span>+1 (555) 123-4567</span>
+                  <span>9350103672</span>
                 </div>
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <Mail className="h-4 w-4" />
-                  <span>info@prochem.com</span>
+                  <span>prochembios@gmail.com</span>
                 </div>
                 <div className="flex items-center space-x-2 text-muted-foreground">
                   <MapPin className="h-4 w-4" />
-                  <span>123 Pharma Street, Medical District</span>
+                  <span>S-0002/37, Sector -3, Rohini Markland CSC-10, North West Delhi, Delhi 110085, India</span>
                 </div>
               </div>
             </div>
